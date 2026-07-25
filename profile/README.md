@@ -3,7 +3,7 @@
 
 ## About Dax
 
-**Dax** is a macOS menu-bar app for developers who build with AI. Twelve
+**Dax** is a macOS menu-bar app for developers who build with AI. Fourteen
 small, sharp tools — Ask AI, Image to URL, Generate Image, and more — each one
 keystroke away, so you never break flow to reach for them. Dax lives quietly
 in the menu bar, works alongside Claude Code, Codex, Cursor, and Gemini CLI,
