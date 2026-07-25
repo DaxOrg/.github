@@ -1,11 +1,5 @@
-![DaxOrg Light](/readme-assets/banner-placeholder.svg#gh-light-mode-only)
-![DaxOrg Dark](/readme-assets/banner-placeholder.svg#gh-dark-mode-only)
-
-<!--
-  Banner is a placeholder — swap /readme-assets/banner-placeholder.svg for the
-  final AI-generated banner (see prompt in the repo's README/notes) and update
-  the two image paths above.
--->
+![DaxOrg Light](/readme-assets/banner.jpeg#gh-light-mode-only)
+![DaxOrg Dark](/readme-assets/banner.jpeg#gh-dark-mode-only)
 
 ## About Dax
 
