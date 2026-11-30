@@ -3,11 +3,14 @@
 
 ## About Dax
 
-**Dax** is a macOS menu-bar app for developers who build with AI. Fourteen
-small, sharp tools — Ask AI, Image to URL, Generate Image, and more — each one
-keystroke away, so you never break flow to reach for them. Dax lives quietly
-in the menu bar, works alongside Claude Code, Codex, Cursor, and Gemini CLI,
-and gets out of the way until you need it.
+Agentic CLIs like Claude Code, Codex, Cursor and OpenCode can now plan, build,
+test and ship real software on their own. Yet most people never use them,
+because a terminal is a hard place to follow an agent's work.
+
+**Dax** is the human harness for CLI agents. Run them side by side on your Mac
+and stay in the loop: agents ask you questions, show you plans to approve,
+report their progress and hand you files, so you can steer them without
+digging through terminals.
 
 **[Dax Companion](https://apps.apple.com/app/dax-companion/id6828041761)** is the
 mobile app for Dax: every agent on your Mac, on your iPhone and iPad. Answer
