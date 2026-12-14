@@ -1,6 +1,3 @@
-![DaxOrg Light](https://raw.githubusercontent.com/DaxOrg/.github/main/readme-assets/banner.jpeg#gh-light-mode-only)
-![DaxOrg Dark](https://raw.githubusercontent.com/DaxOrg/.github/main/readme-assets/banner.jpeg#gh-dark-mode-only)
-
 ## About Dax
 
 Agentic CLIs like Claude Code, Codex, Cursor and OpenCode can now plan, build,
